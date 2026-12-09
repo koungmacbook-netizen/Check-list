@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>QSC Daily Work Plan – Potato Corner MGM</title>
+<meta name="claude:search" content="แอปตารางงาน QSC รายวันสำหรับร้าน Potato Corner สาขา MGM แบ่งงานเป็นเปิดร้าน ช่วงขาย ล้างลึก และปิดร้าน มีแจ้งเตือนตามเวลา ติ๊กงานเสร็จ แนบรูปประกอบ และรายงานประจำวันพร้อมรูปสำหรับพิมพ์เป็น PDF">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#fff6e0;--cd:#fff;--tx:#2a1d12;--mu:#7b6a55;--rd:#d3291c;--yl:#ffc62b;--ok:#17894a;--bd:#ecdcb8;--wn:#fff0cf;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1510;--cd:#2a2018;--tx:#f6ebd8;--mu:#b9a68c;--rd:#ff6a58;--bd:#44352a;--wn:#3a2d17;--ok:#4fd183}}
+:root[data-theme="dark"]{--bg:#1c1510;--cd:#2a2018;--tx:#f6ebd8;--mu:#b9a68c;--rd:#ff6a58;--bd:#44352a;--wn:#3a2d17;--ok:#4fd183}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 'Noto Sans Thai',Tahoma,sans-serif;max-width:640px;margin:auto;padding:0 12px 80px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);padding:10px 0 6px;z-index:5}
+h1{font-size:19px;margin:0;font-weight:800}h1 span{color:var(--rd)}
+.sub{color:var(--mu);font-size:13px}
+.bar{height:10px;background:var(--bd);border-radius:6px;overflow:hidden;margin:8px 0 2px}.bar i{display:block;height:100%;background:var(--ok);transition:width .3s}
+.tabs{display:flex;gap:6px;margin:8px 0}.tabs button,.nv button,.bt{font:inherit;border:2px solid var(--tx);background:var(--cd);color:var(--tx);border-radius:10px;padding:8px 12px;cursor:pointer}
+.tabs button{flex:1;font-weight:600}.tabs .on{background:var(--yl);color:#2a1d12}
+.nv{display:flex;gap:6px;align-items:center;justify-content:space-between;margin:6px 0}.nv b{flex:1;text-align:center;font-size:14px}
+.br{display:flex;gap:6px;margin:6px 0}.br select,.br input,.br button{font:inherit;border:2px solid var(--tx);background:var(--cd);color:var(--tx);border-radius:10px;padding:6px 10px;margin:0}.br select,.br input{flex:1;min-width:0}.br button{cursor:pointer;font-weight:600}
+#bn{display:none;background:var(--rd);color:#fff;padding:10px 12px;border-radius:10px;margin:6px 0;font-weight:600}
+h2{font-size:16px;margin:18px 0 6px;padding:6px 10px;background:var(--yl);color:#2a1d12;border-radius:8px;display:flex;justify-content:space-between}
+.t{display:flex;gap:10px;background:var(--cd);border:1px solid var(--bd);border-radius:12px;padding:10px;margin:8px 0}
+.t.ok{opacity:.78;border-color:var(--ok)}
+.ck{flex:none;width:38px;height:38px;border-radius:10px;border:3px solid var(--tx);background:var(--cd);color:#fff;font-size:22px;cursor:pointer}
+.ok .ck{background:var(--ok);border-color:var(--ok)}
+.b{flex:1;min-width:0}.b b{display:block;font-weight:600}.b small{display:block;color:var(--mu);font-size:12.5px}
+.w{display:inline-block;background:var(--wn);color:var(--rd);font-size:12px;padding:1px 8px;border-radius:8px;margin:4px 4px 0 0;font-weight:600}
+.g{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.th{position:relative}.th img{width:64px;height:64px;object-fit:cover;border-radius:8px;display:block}
+.th i{position:absolute;top:-6px;right:-6px;background:var(--rd);color:#fff;width:20px;height:20px;border-radius:50%;text-align:center;font-style:normal;line-height:20px;cursor:pointer}
+.ad{border:2px dashed var(--mu);border-radius:8px;padding:0 10px;height:64px;display:flex;align-items:center;font-size:13px;cursor:pointer;color:var(--mu)}
+textarea,input[type=text]{width:100%;font:inherit;font-size:14px;margin-top:6px;border:1px solid var(--bd);border-radius:8px;padding:6px 8px;background:var(--bg);color:var(--tx)}
+.card{background:var(--cd);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:8px 0}
+.rp img{width:100%;max-width:150px;border-radius:6px;margin:4px 4px 0 0}
+.rp .r{padding:6px 0;border-bottom:1px solid var(--bd);font-size:14px}.no{color:var(--rd);font-weight:600}.yes{color:var(--ok);font-weight:600}
+#zm{display:none;position:fixed;inset:0;background:#000d;z-index:20;align-items:center;justify-content:center}#zm img{max-width:96%;max-height:92%}
+#ts{position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--tx);color:var(--bg);padding:12px;border-radius:10px;display:none;z-index:30;text-align:center}
+@media print{header .tabs,.nv,#bn,.noprint{display:none}body{padding:0}header{position:static}}
+</style>
+</head>
+<body>
+<header>
+<h1>Potato Corner <span id="bname">MGM</span> · ตารางงาน QSC</h1><div class="br noprint" id="bs"></div>
+<div class="sub" id="pg"></div><div class="bar"><i id="pb"></i></div>
+<div class="tabs"><button data-a="tab" data-v="d">งานวันนี้</button><button data-a="tab" data-v="m">ประจำเดือน</button><button data-a="tab" data-v="r">รายงาน</button></div>
+</header>
+<div id="bn"></div>
+<main id="app"></main>
+<div id="zm" data-a="zx"><img alt=""></div><div id="ts"></div>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>fmt(new Date());
+/* เวลาแจ้งเตือนของแต่ละช่วง แก้ได้ที่นี่ */
+const SL=[['o','เปิดร้าน','08:30'],['m','ช่วงขาย','12:00'],['w','ล้างลึกประจำวัน','14:30'],['c','ปิดร้าน','20:30']];
+/* [id,ช่วง,งาน,มาตรฐาน/ข้ออ้างอิงใน QSC,ถูกหักในรอบล่าสุด(0/1),ต้องแนบรูป(0/1)] */
+const B=[
+['a1','o','ตรวจป้ายวันผลิต/วันหมดอายุของวัตถุดิบทุกชนิด ห้ามหมดอายุ','ข้อ 1.1a · ไม่มีป้ายถูกหัก 5 คะแนน',1,1],
+['a2','o','ตรวจผงปรุงรสที่ยังไม่แกะ ถ้าหมดอายุให้แยกออกจากชั้นทันที','ข้อ 1.3b · พบหมดอายุบนชั้น ถูกหัก 3 คะแนน',1,1],
+['a3','o','ผงปรุงที่เปิดแล้ว: ติดป้ายหมดอายุ (อายุ 2 วัน) ปิดฝา มัดถุง 2 ชั้น','ข้อ 1.3c, 1.3d',0,0],
+['a4','o','วัดอุณหภูมิตู้แช่แข็ง -18°C (±3) ไม่มีน้ำแข็งเกาะหนา ไม่มีคราบ','ข้อ 1.1d, 1.4c · รอบล่าสุดพบน้ำแข็งหนาและคราบสะสม',1,1],
+['a5','o','ตู้แช่เย็น 2–5°C ไม่มีน้ำแข็ง ด้านในและนอกสะอาด','ข้อ 2.1c',1,1],
+['a6','o','น้ำมันทอด 180°C (±10) ปริมาณพอ มีป้ายวันหมดอายุน้ำมัน','ข้อ 1.2d',0,0],
+['a7','o','เครื่องดื่มครบ 4 ชนิด ชนิดละ 2 กระป๋องขึ้นไป หัวเชื้อไม่หมดอายุ','ข้อ 2.1a, 2.1b, 2.1f',0,0],
+['a8','o','ของทุกชนิดวางสูงจากพื้น 15 ซม.ขึ้นไป ปิดฝาภาชนะ','ข้อ 1.1g',0,0],
+['h1','o','ผู้จัดการตรวจพนักงานทุกคนก่อนเข้างาน: เล็บสั้นสะอาด ไม่ทาสี หมวกคลุมผม ยูนิฟอร์ม รองเท้า เข็มขัด','ข้อ B2.h, B3 · พบเล็บยาว 2 คน ถูกหัก 1 คะแนน',1,1],
+['h2','o','พนักงานไม่มีอาการป่วย แผลที่มือปิดพลาสเตอร์กันน้ำ','ข้อ B2.c, B2.g',0,0],
+['p1','o','เช็ดเครื่อง POS/Odoo เครื่องพิมพ์ โทรศัพท์ iPad และจุดสแกน QR','ข้อ C2.a · คราบสะสม ถูกหัก 2 คะแนน',1,1],
+['s1','o','เปิดกะด้วย Open-Close Checklist','ข้อ B5.f',0,0],
+['s2','o','ตารางงาน 2 สัปดาห์ติดที่เห็นชัด และตารางมอบหมายหน้าที่หลัก/รอง','ข้อ B4.a, B4.b',0,0],
+['s3','o','รอบร้าน: พื้นหน้าร้าน โต๊ะ เก้าอี้ ถังขยะมีฝาและไม่ล้น','ข้อ C1',0,0],
+['m1','m','ตรวจเล็บ ถุงมือ ห้ามเล่นมือถือขณะทำงาน (รอบช่วงขาย)','ข้อ B2.d, B3.e',0,0],
+['m2','m','น้ำมัน 180°C ตั้งเวลาตามไซส์ ไม่กดหยุดก่อนสัญญาณ พักมันก่อนเสิร์ฟ','ข้อ 1.2b–e',0,0],
+['m3','m','ชั่งน้ำหนักก่อน/หลังทอด ใช้ที่คีบหรือช้อน ไม่จับอาหารด้วยมือ','ข้อ 1.1i, 1.2a, 1.2f',0,0],
+['m4','m','ทักทายใน 5 วินาที แนะนำเมนู/อัปไซส์/โปรโมชั่น/สมาชิก ทวนออเดอร์ ถามเงินสดหรือโอน (โอนต้องถ่ายรูปยืนยัน)','ข้อ B1',0,0],
+['m5','m','ช่วง Peak มี Duty Manager อยู่ในร้าน','ข้อ B4.c',0,0],
+['m6','m','เช็ดโต๊ะ ที่รับอาหาร เคาน์เตอร์ ถังขยะไม่ล้น','ข้อ C1, C2.b, C2.d',0,0],
+['m7','m','เช็กสต็อกวัตถุดิบและเครื่องดื่มไม่ให้ขาด Raw waste ไม่เกิน 1.5%','ข้อ B4.d',0,0],
+['m8','m','รอบกลางวัน: แยกของหมดอายุ/เสียหาย ติดป้ายรอทำลาย','ข้อ 1.4g · รอบล่าสุดพบของหมดอายุไม่แยก',1,1],
+['c1','c','ล้างหัวจ่าย POSMIX หลังปิดขาย ไม่มีคราบสะสม','ข้อ 2.1d, 2.1g · รอบล่าสุดคราบฝังแน่น',1,1],
+['c2','c','ล้างกล่องใส่ผงปรุงรสทุกวัน ห้ามใช้กล่องเก่า','ข้อ 1.3f',0,0],
+['c3','c','ไม่เก็บมันทอดสุกข้ามคืน','ข้อ 1.1f',0,0],
+['c4','c','ล้างอ่างน้ำ ก๊อก ถังดักไขมัน ทั้งในและนอก','ข้อ C3.c, C3.d',1,1],
+['c5','c','ล้างอุปกรณ์เล็ก: GN pan ที่คีบ ช้อนตวง มีด ให้พร้อมใช้','ข้อ C4.L · ไม่สะอาด ถูกหัก 1 คะแนน',1,1],
+['c6','c','นับเงินทอน กรอกใบตรวจเงินทอน (ธนบัตร 500–100,000) ให้ตรงระบบ','ใบกวดเงินทอน, ข้อ B4.i',0,0],
+['c7','c','ปิดกะแคชเชียร์ (เช้า/เย็น) และบันทึกยอดขายประจำวัน','ข้อ B5.a, B5.c',0,0],
+['c8','c','อัปเดตไฟล์ Daily Stock และ Waste เทียบเป้า','ข้อ B5.g, B4.f',0,0],
+['c9','c','นำยอดขายฝากธนาคาร (หัวหน้างานเท่านั้น) เก็บ Pay-in Slip อย่างน้อย 3 เดือน','ข้อ B5.e, B4.g',0,0],
+['c10','c','เก็บกุญแจลิ้นชักเงินไว้กับ Store/Assistant Manager ไม่ทิ้งไว้ในเครื่อง','ข้อ B4.h',0,0],
+['c11','c','ปิดร้าน: ปิดฝาภาชนะทุกใบ เททิ้งถังขยะ พื้นแห้ง ปิด Open-Close Checklist','ข้อ B5.f, C1–C3',0,0]];
+/* งานล้างลึกหมุนเวียนตามวัน (0 = อาทิตย์) */
+const DEEP=[
+['ป้ายโลโก้ ทีวี ไฟและสายไฟทุกดวงใช้ได้ สีเดียวกัน แล้วประชุมทีมสรุปสัปดาห์','ข้อ C1.b, C1.f, C2.g, C4.G',0,0],
+['ละลายน้ำแข็งและล้างตู้แช่แข็งทั้งใบ (ย้ายของแช่ไปที่เย็นระหว่างล้าง)','ข้อ 2.1c · จุดที่ตกรอบล่าสุด',1,1],
+['ล้างลึกเครื่อง POSMIX ขัดคราบฝังแน่นที่พื้นผิวและหัวจ่าย','ข้อ 2.1d · จุดที่ตกรอบล่าสุด',1,1],
+['ตู้แช่เย็น ชั้นวาง ภาชนะในตู้ ขอบยางไม่ขาด ไม่มีน้ำขัง จัดแบบ FIFO','ข้อ C4.A–D',0,0],
+['เครื่องทอด ภาชนะรองหลังทอด และถังดักไขมัน','ข้อ C3.d, C4.E, C4.F',0,1],
+['ตรวจชั้นเก็บสต็อกทั้งร้าน FIFO/FEFO ป้ายวันหมดอายุครบ ไม่มีของหมดอายุ','ข้อ 1.4a–e · พบของหมดอายุ ตัดทั้งหัวข้อ 1.4',1,1],
+['ล้างลึกกระบอก Shake ตาชั่ง ช้อนตวง พื้นครัว ตรวจท่อน้ำรั่ว','ข้อ C3.h, C3.i, C4.H',0,0]];
+const DN=['อาทิตย์','จันทร์','อังคาร','พุธ','พฤหัสบดี','ศุกร์','เสาร์'];
+const M=[
+['k1','m','บันทึกการบำรุงรักษาเชิงป้องกันของซัพพลายเออร์ (อย่างน้อยเดือนละ 1 ครั้ง)','ข้อ 2.1e · 5 คะแนน',0,1],
+['k2','m','ตรวจไส้กรองเครื่องกรองน้ำ ไม่เกิน 6 เดือน','ข้อ C4.K',0,1],
+['k3','m','พนักงาน Manpower เข้าปฐมนิเทศ 90% ขึ้นไป (แนบรายชื่อ)','ข้อ B4.j',0,1],
+['k4','m','ตรวจแมลงและสัตว์พาหะ กลิ่นหนู แมลงสาบ ทั้งร้าน','ข้อ C2.f · พบแล้วตัดทั้งหัวข้อ 5 คะแนน',0,1],
+['k5','m','ตรวจ Pay-in Slip ครบ 3 เดือนย้อนหลัง','ข้อ B4.g',0,1],
+['k6','m','ตรวจตัวเองตามแบบฟอร์ม QSC ก่อนผู้ตรวจมา แนบรูปจุดเสี่ยง','เป้า 90% ขึ้นไป (รอบ 8/12: 85% ระดับ Standard ไม่มีอินเซนทีฟ)',0,1]];
+const T=d=>{const w=new Date(d+'T00:00').getDay();return B.concat([['w'+w,'w',...DEEP[w]]])};
+let S={};try{S=JSON.parse(localStorage.getItem('qsc1'))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem('qsc1',JSON.stringify(S))}catch(e){}};
+S.br=S.br||[{id:'mgm',name:'MGM'},{id:'psn',name:'PSN (Phonsinuan)'}];S.cb=S.cb||'mgm';
+const D=k=>S[k]=S[k]||{done:{},note:{}};
+const pre=()=>S.cb=='mgm'?'':S.cb+'~';
+const bn=()=>(S.br.find(b=>b.id==S.cb)||S.br[0]).name;
+let adding=0;
+const brHtml=()=>adding?`<input type="text" id="nb" placeholder="ชื่อสาขาใหม่"><button data-a="as">บันทึก</button><button data-a="ac">ยกเลิก</button>`:`<select id="bsel" aria-label="สาขา">${S.br.map(b=>`<option value="${b.id}"${b.id==S.cb?' selected':''}>${esc(b.name)}</option>`).join('')}</select><button data-a="ab">+ เพิ่มสาขา</button>`;
+let db,P={},cur=today(),tab='d';
+const openDb=()=>new Promise(r=>{try{const q=indexedDB.open('qsc',1);q.onupgradeneeded=()=>q.result.createObjectStore('p');q.onsuccess=()=>{db=q.result;r()};q.onerror=()=>r()}catch(e){r()}});
+const load=sc=>new Promise(r=>{P={};if(!db)return r();const o=db.transaction('p').objectStore('p').openCursor(IDBKeyRange.bound(sc+'|',sc+'|\uffff'));o.onsuccess=()=>{const c=o.result;if(c){(P[c.key.split('|')[1]]=P[c.key.split('|')[1]]||[]).push({k:c.key,u:c.value});c.continue()}else r()};o.onerror=()=>r()});
+const put=(k,v)=>new Promise(r=>{const t=db.transaction('p','readwrite');t.objectStore('p').put(v,k);t.oncomplete=r;t.onerror=r});
+const del=k=>new Promise(r=>{const t=db.transaction('p','readwrite');t.objectStore('p').delete(k);t.oncomplete=r});
+const shrink=f=>new Promise(r=>{const i=new Image,u=URL.createObjectURL(f);i.onload=()=>{const s=Math.min(1,900/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=i.width*s;c.height=i.height*s;c.getContext('2d').drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);r(c.toDataURL('image/jpeg',.72))};i.onerror=()=>r(null);i.src=u});
+const toast=m=>{const t=$('#ts');t.textContent=m;t.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>t.style.display='none',2600)};
+const hm=ts=>new Date(ts).toLocaleTimeString('th-TH',{hour:'2-digit',minute:'2-digit'});
+const sc=()=>pre()+(tab=='m'?cur.slice(0,7):cur);
+const list=()=>tab=='m'?M:T(cur);
+function tk(t,d){const [id,,ti,sd,pt,ph]=t,ok=d.done[id],ps=P[id]||[];
+return `<div class="t${ok?' ok':''}" data-id="${id}"><button class="ck" data-a="ck" aria-label="เสร็จแล้ว">${ok?'✓':''}</button><div class="b"><b>${esc(ti)}</b><small>${esc(sd)}</small>${pt?'<span class="w">⚠ ถูกหักในการตรวจล่าสุด</span>':''}${ph?'<span class="w">📷 ต้องแนบรูป</span>':''}${ok?`<small>เสร็จเมื่อ ${hm(ok)}</small>`:''}<div class="g">${ps.map(p=>`<span class="th"><img src="${p.u}" alt="รูปประกอบ" data-a="zm"><i data-a="rm" data-k="${p.k}">×</i></span>`).join('')}<label class="ad">📷 แนบรูป<input type="file" accept="image/*" multiple hidden></label></div><textarea rows="1" placeholder="บันทึกหรือปัญหาที่พบ (ไม่บังคับ)">${esc(d.note[id]||'')}</textarea></div></div>`}
+function progress(){const d=D(sc()),l=list(),n=l.filter(t=>d.done[t[0]]).length;$('#pg').textContent=`เสร็จ ${n} จาก ${l.length} งาน`;$('#pb').style.width=(l.length?n/l.length*100:0)+'%'}
+function nav(){const dt=new Date(cur+'T00:00');return `<div class="nv"><button data-a="nv" data-v="-1">◀</button><b>${tab=='m'?'เดือน '+dt.toLocaleDateString('th-TH',{month:'long',year:'numeric'}):'วัน'+DN[dt.getDay()]+'ที่ '+dt.toLocaleDateString('th-TH',{day:'numeric',month:'long',year:'numeric'})}</b><button data-a="nv" data-v="1">▶</button><button data-a="nv" data-v="0">วันนี้</button></div>`}
+async function R(){await load(sc());document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v==tab));const d=D(sc());let h=nav();
+if(tab=='d'){const w=new Date(cur+'T00:00').getDay();SL.forEach(([s,l,t])=>{const ts=T(cur).filter(x=>x[1]==s);h+=`<h2><span>${l}${s=='w'?' · วัน'+DN[w]:''}</span><span>${t} น.</span></h2>`+ts.map(x=>tk(x,d)).join('')})}
+else if(tab=='m'){h+=`<div class="card"><b>ผลตรวจ QSC ล่าสุด 8/12/2026 = 85%</b><br><small>Quality 25/35 · Service 29/30 · Cleanliness 31/35 · ต่ำกว่า 90% จึงไม่ได้อินเซนทีฟ</small></div>`+M.map(x=>tk(x,d)).join('')}
+else{h+=report(d)}
+$('#app').innerHTML=h;$('#bname').textContent=bn();$('#bs').innerHTML=brHtml();progress();banner()}
+function report(d){const l=T(cur),n=l.filter(t=>d.done[t[0]]).length;
+let h=`<div class="card rp"><b>รายงานงาน QSC ประจำวัน · Potato Corner ${esc(bn())}</b><br><small>เสร็จ ${n} จาก ${l.length} งาน (${Math.round(n/l.length*100)}%)</small><input type="text" data-f="who" placeholder="ผู้ปฏิบัติงาน / พนักงาน" value="${esc(d.who||'')}"><input type="text" data-f="mgr" placeholder="ผู้จัดการกะ (ตรวจรับ)" value="${esc(d.mgr||'')}"><p class="noprint"><small>บันทึกเป็นไฟล์ PDF พร้อมรูปได้จากปุ่ม Export → PDF ของหน้านี้</small></p></div>`;
+SL.forEach(([s,lb])=>{h+=`<div class="card rp"><b>${lb}</b>`+l.filter(x=>x[1]==s).map(x=>{const ok=d.done[x[0]];return `<div class="r"><span class="${ok?'yes':'no'}">${ok?'✓ '+hm(ok):'✗ ยังไม่ทำ'}</span> ${esc(x[2])}${d.note[x[0]]?`<br><small>บันทึก: ${esc(d.note[x[0]])}</small>`:''}${(P[x[0]]||[]).length?'<br>'+P[x[0]].map(p=>`<img src="${p.u}" alt="รูปประกอบ">`).join(''):''}</div>`}).join('')+'</div>'});return h}
+function banner(){const t=today(),d=D(pre()+t),n=new Date(),m=n.getHours()*60+n.getMinutes();let msg='';
+SL.forEach(([s,l,tm])=>{const [a,b]=tm.split(':');if(m>=a*60+ +b){const p=T(t).filter(x=>x[1]==s&&!d.done[x[0]]);if(p.length){msg=`ถึงเวลา${l}แล้ว ยังเหลือ ${p.length} งาน`;S.n=S.n||{};const k=pre()+t+s;if(!S.n[k]){S.n[k]=1;save();try{if(Notification.permission=='granted')new Notification('QSC · '+l,{body:msg})}catch(e){}}}}});
+const e=$('#bn');e.style.display=msg?'block':'none';e.textContent=msg}
+document.addEventListener('click',async e=>{const el=e.target.closest('[data-a]');if(!el)return;const a=el.dataset.a,id=e.target.closest('.t')?.dataset.id;
+if(a=='tab'){tab=el.dataset.v;R()}
+else if(a=='nv'){const v=+el.dataset.v,d=new Date(cur+'T00:00');if(!v)cur=today();else if(tab=='m')d.setMonth(d.getMonth()+v),cur=fmt(d);else d.setDate(d.getDate()+v),cur=fmt(d);R()}
+else if(a=='ck'){const d=D(sc()),t=list().find(x=>x[0]==id);if(!d.done[id]&&t[5]&&!(P[id]||[]).length)return toast('งานนี้ต้องแนบรูปก่อนจึงจะติ๊กว่าเสร็จ');d.done[id]=d.done[id]?0:Date.now();save();R()}
+else if(a=='rm'){await del(el.dataset.k);R()}
+else if(a=='zm'){$('#zm img').src=el.src;$('#zm').style.display='flex'}
+else if(a=='zx'){$('#zm').style.display='none'}
+else if(a=='ab'){adding=1;await R();$('#nb')?.focus()}
+else if(a=='ac'){adding=0;R()}
+else if(a=='as'){const n=$('#nb').value.trim();if(!n)return toast('กรอกชื่อสาขาก่อน');const id='b'+Date.now().toString(36);S.br.push({id,name:n});S.cb=id;adding=0;save();R()}});
+document.addEventListener('change',async e=>{const t=e.target,id=t.closest('.t')?.dataset.id;
+if(t.id=='bsel'){S.cb=t.value;save();R()}
+else if(t.type=='file'&&db){for(const f of t.files){const u=await shrink(f);if(u)await put(sc()+'|'+id+'|'+Date.now()+Math.random().toString(36).slice(2,5),u)}R()}
+else if(t.tagName=='TEXTAREA'){D(sc()).note[id]=t.value;save()}
+else if(t.dataset.f){D(sc())[t.dataset.f]=t.value;save()}});
+openDb().then(R);setInterval(banner,30000);
+try{if('Notification' in window&&Notification.permission=='default')document.addEventListener('click',()=>Notification.requestPermission(),{once:true})}catch(e){}
+</script>
+</body>
+</html>
