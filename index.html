@@ -122,7 +122,7 @@ let adding=0;
 const say=(t,l)=>{try{const s=speechSynthesis,u=new SpeechSynthesisUtterance(t),vs=s.getVoices(),v=vs.find(x=>x.lang.replace('_','-').toLowerCase().startsWith(l.slice(0,2)));u.lang=l;u.rate=.95;if(v)u.voice=v;else if(vs.length)toast('เครื่องนี้ไม่มีเสียงภาษาไทย เปิดในตั้งค่า > เสียงพูด (Text-to-speech)');if(s.speaking||s.pending)s.cancel();s.resume();setTimeout(()=>s.speak(u),150)}catch(e){toast('เบราว์เซอร์นี้ไม่รองรับเสียงพูด')}};
 const FU=30; /* นาทีก่อนแจ้งเตือนซ้ำ ถ้ายังไม่ทำงาน */
 const nm=l=>l.startsWith('ช่วง')?l:'ช่วง'+l;
-const speak=(l,f)=>say(f?(l?nm(l)+' ':'')+'ระบบตรวจสอบคุณยังไม่ได้ทำหัวข้อนี้กรุณาดำเนินงานด้วยค่ะ':'ถึงเวลาทำ Quest'+(l?' '+nm(l):'')+' แล้วค่ะ กรุณาดำเนินงานด้วยค่ะ','th-TH');
+const speak=(l,f)=>say(f?'ระบบตรวจสอบยังไม่ได้ทำ Quest ประจำวันกรุณาดำเนินงานช่วงตามเวลาด้วยค่ะ':'ถึงเวลาทำ Quest'+(l?' '+nm(l):'')+' แล้วค่ะ กรุณาดำเนินงานด้วยค่ะ','th-TH');
 const setSp=()=>{$('#sp').textContent=S.sp?'🔊 เสียงเตือน: เปิด (กดเพื่อปิด)':'🔇 เสียงเตือน: ปิด (กดเพื่อเปิด)'};
 const brHtml=()=>adding?`<input type="text" id="nb" placeholder="ชื่อสาขาใหม่"><button data-a="as">บันทึก</button><button data-a="ac">ยกเลิก</button>`:`<select id="bsel" aria-label="สาขา">${S.br.map(b=>`<option value="${b.id}"${b.id==S.cb?' selected':''}>${esc(b.name)}</option>`).join('')}</select><button data-a="ab">+ เพิ่มสาขา</button>`;
 let db,P={},cur=today(),tab='d';
